@@ -1,0 +1,9 @@
+##gff-version 3
+toy	demo	gene	1	15	.	+	.	ID=g1
+toy	demo	mRNA	1	15	.	+	.	ID=t1;Parent=g1
+toy	demo	CDS	1	4	.	+	0	Parent=t1
+toy	demo	CDS	11	15	.	+	2	Parent=t1
+toy	demo	gene	31	44	.	-	.	ID=g2
+toy	demo	mRNA	31	44	.	-	.	ID=t2;Parent=g2
+toy	demo	CDS	31	35	.	-	2	Parent=t2
+toy	demo	CDS	41	44	.	-	0	Parent=t2

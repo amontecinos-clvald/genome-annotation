@@ -1,0 +1,18 @@
+{
+  "version": "0.1.0",
+  "scope": "standard nuclear genetic code; strict GFF3 subset",
+  "status": "PASS",
+  "contigs": 1,
+  "genome_bp": 80,
+  "features": {
+    "gene": 2,
+    "mRNA": 2,
+    "CDS": 4
+  },
+  "coding_transcripts": 2,
+  "flagged_transcripts": 0,
+  "inputs": {
+    "PORTFOLIO_ROOT/genome-annotation/examples/demo/genome.fasta": "8a5d1353f1af863c347bdbd3a699fec6306ca48b6000851cbdc900c7bd059591",
+    "PORTFOLIO_ROOT/genome-annotation/examples/demo/annotation.gff3": "0ece7f2f6023f1c6d5a629e1afb70fcc9ce2c0ab79ab1d2bf7a51cfd92881f35"
+  }
+}
